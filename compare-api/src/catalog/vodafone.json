@@ -1,0 +1,195 @@
+{
+  "provider": { "key": "vodafone", "name": "Vodafone Greece" },
+  "currency": "EUR",
+  "bundleType": "Internet",
+  "plans": [
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "VF_FTTH_300_PLUS",
+      "displayName": "Full Fiber 300 Plus",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6", "secureNetFamily": true },
+      "fees": { "activationFee": 5, "activationFeeNote": "Subsidized via Gigabit Voucher" },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 32.20, "listPrice": 25.95, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 34.19, "listPrice": 27.94, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "VF_FTTH_500_PLUS",
+      "displayName": "Full Fiber 500 Plus",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6", "secureNetFamily": true },
+      "fees": { "activationFee": 5, "activationFeeNote": "Subsidized via Gigabit Voucher" },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 36.95, "listPrice": 30.70, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 38.95, "listPrice": 32.70, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "VF_FTTH_1000_PLUS",
+      "displayName": "Full Fiber 1Gbps Plus",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6", "secureNetFamily": true },
+      "fees": { "activationFee": 5, "activationFeeNote": "Subsidized via Gigabit Voucher" },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 41.75, "listPrice": 35.50, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 43.71, "listPrice": 37.46, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "VF_FTTH_100",
+      "displayName": "Full Fiber 100",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": { "includesTV": false },
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 360,
+        "internationalLandlineMinutes": 360,
+        "internationalCountries": 45
+      },
+      "perks": { "router": "Wi-Fi 6" },
+      "fees": { "activationFee": 5, "activationFeeNote": "Subsidized via Gigabit Voucher" },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 27.50, "voucherApplied": false },
+        "withoutVodafoneMobileContract": { "monthly": 29.50, "voucherApplied": false }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_100"],
+      "planCode": "VF_VDSL_100",
+      "displayName": "Fiber 100",
+      "technology": "VDSL",
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": { "includesTV": false },
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 360,
+        "internationalLandlineMinutes": 360,
+        "internationalCountries": 45
+      },
+      "perks": { "router": "Wi-Fi 6" },
+      "fees": null,
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 28, "voucherApplied": false },
+        "withoutVodafoneMobileContract": { "monthly": 29, "voucherApplied": false }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_100"],
+      "planCode": "VFCU_VDSL_100",
+      "displayName": "Fiber CU 100",
+      "technology": "VDSL",
+      "isStudentOffer": true,
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": { "includesTV": false },
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 360,
+        "internationalLandlineMinutes": 360,
+        "internationalCountries": 45
+      },
+      "contractMonths": 24,
+      "perks": { "router": "Wi-Fi 6" },
+      "fees": null,
+      "prices": {
+        "standard": { "monthly": 20, "voucherApplied": false }
+      }
+    },
+    {
+      "providerCodes": ["ADSL"],
+      "planCode": "VF_CU_ADSL",
+      "displayName": "CU 24",
+      "technology": "ADSL",
+      "isStudentOffer": true,
+      "downMbps": 24,
+      "upMbps": 1,
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV Start για 12 μήνες",
+        "channels": 25,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "voice": {
+        "landlineUnlimited": false
+      },
+      "contractMonths": 24,
+      "perks": null,
+      "fees": null,
+      "prices": {
+        "standard": { "monthly": 17.9, "voucherApplied": false }
+      }
+    },
+    {
+      "providerCodes": ["ADSL"],
+      "planCode": "VF_ADSL",
+      "displayName": "Vodafone 24",
+      "technology": "ADSL",
+      "isStudentOffer": false,
+      "downMbps": 24,
+      "upMbps": 1,
+      "tv": {
+        "includesTV": false
+      },
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 300
+      },
+      "contractMonths": 24,
+      "perks": null,
+      "fees": null,
+      "prices": {
+        "standard": { "monthly": 18.9, "voucherApplied": false }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_50"],
+      "planCode": "VF_VDSL",
+      "displayName": "Vodafone 50",
+      "technology": "VDSL",
+      "isStudentOffer": false,
+      "downMbps": 50,
+      "upMbps": 5,
+      "tv": {
+        "includesTV": false
+      },
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 360,
+        "internationalLandlineMinutes": 360,
+        "internationalCountries": 45
+      },
+      "contractMonths": 24,
+      "perks": null,
+      "fees": null,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 21.10 },
+        "withoutVodafoneMobileContract": { "monthly": 22.10}
+      }
+    }
+  ]
+}

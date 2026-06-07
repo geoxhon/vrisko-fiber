@@ -1,0 +1,5 @@
+/* Reset the Vite starter styles that were constraining layout */
+#root { all: unset; }
+
+/* Optional: tiny helpers (keep it minimal; Tailwind will do the rest) */
+.container { margin-inline: auto; max-width: 72rem; padding-inline: 1rem; }

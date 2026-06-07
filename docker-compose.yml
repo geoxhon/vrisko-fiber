@@ -1,0 +1,70 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+    - "6379:6379"
+    networks: [app-net]
+  db:
+    container_name: mysql
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:-compare}
+      MYSQL_USER: ${DB_USER:-compare}
+      MYSQL_PASSWORD: ${DB_PASS:-compare}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root}
+    ports:
+      - "${DB_PORT:-3306}:3306"
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-p${DB_ROOT_PASSWORD:-root}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    networks: [app-net]
+
+  api:
+    image: node:20-alpine
+    working_dir: /usr/src/app
+    command: sh -c "npm ci && npm run start:dev"
+    volumes:
+      - ./compare-api:/usr/src/app
+      - api-node-modules:/usr/src/app/node_modules
+    environment:
+      NODE_ENV: development
+      PORT: 3000
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_USER: ${DB_USER:-compare}
+      DB_PASS: ${DB_PASS:-compare}
+      DB_NAME: ${DB_NAME:-compare}
+    ports:
+      - "${API_PORT:-3000}:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [app-net]
+
+  # Frontend placeholder (only runs when you enable the 'frontend' profile)
+  web:
+    image: node:20-alpine
+    working_dir: /usr/src/app
+    command: sh -c "npm ci && npm run dev"
+    volumes:
+      - ./frontend:/usr/src/app            # change to your actual frontend folder when you create it
+      - web-node-modules:/usr/src/app/node_modules
+    environment:
+      NODE_ENV: development
+      # Update to match your framework’s env var (e.g., NEXT_PUBLIC_API_URL)
+      VITE_API_URL: "http://localhost:${API_PORT:-3000}/api"
+    ports:
+      - "${WEB_PORT:-5173}:5173"           # Vite default; change if you use Next.js (3000)
+    networks: [app-net]
+
+volumes:
+  api-node-modules:
+  web-node-modules:
+  db-data:
+
+networks:
+  app-net:

@@ -1,0 +1,376 @@
+{
+  "provider": { "key": "vodafone", "name": "Vodafone Greece" },
+  "currency": "EUR",
+  "bundleType": "Internet+TV",
+  "plans": [
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "VF_FTTH_300_TV",
+      "displayName": "Full Fiber 300 Plus με Vodafone TV",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileUnlimited": true
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 25,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": {
+        "router": "Wi-Fi 6",
+        "secureNetFamily": true
+      },
+      "fees": {
+        "activationFee": 5,
+        "activationFeeNote": "Επιδότηση Gigabit Voucher"
+      },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 33.25, "listPrice": 27.00, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 38.25, "listPrice": 32.00, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "VF_FTTH_500_TV",
+      "displayName": "Full Fiber 500 Plus με Vodafone TV",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileUnlimited": true
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 25
+      },
+      "perks": {
+        "router": "Wi-Fi 6",
+        "secureNetFamily": true
+      },
+      "fees": {
+        "activationFee": 5,
+        "activationFeeNote": "Επιδότηση Gigabit Voucher"
+      },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 43.23, "listPrice": 36.98, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 48.23, "listPrice": 41.98, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "VF_FTTH_1000_TV",
+      "displayName": "Full Fiber 1Gbps Plus με Vodafone TV",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileUnlimited": true
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 25,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": {
+        "router": "Wi-Fi 6",
+        "secureNetFamily": true
+      },
+      "fees": {
+        "activationFee": 5,
+        "activationFeeNote": "Επιδότηση Gigabit Voucher"
+      },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 48.01, "listPrice": 41.76, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 53.01, "listPrice": 46.76, "voucherApplied": true }
+      }
+    },
+
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "VF_FTTH_300_TVPLUS",
+      "displayName": "Full Fiber 300 Plus με Vodafone TV Plus",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileUnlimited": true
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV Plus",
+        "channels": 35,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": {
+        "router": "Wi-Fi 6",
+        "secureNetFamily": true
+      },
+      "fees": {
+        "activationFee": 5,
+        "activationFeeNote": "Επιδότηση Gigabit Voucher"
+      },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 36.55, "listPrice": 30.30, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 41.55, "listPrice": 35.30, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "VF_FTTH_500_TVPLUS",
+      "displayName": "Full Fiber 500 Plus με Vodafone TV Plus",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileUnlimited": true
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV Plus",
+        "channels": 35,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": {
+        "router": "Wi-Fi 6",
+        "secureNetFamily": true
+      },
+      "fees": {
+        "activationFee": 5,
+        "activationFeeNote": "Επιδότηση Gigabit Voucher"
+      },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 46.52, "listPrice": 40.27, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 51.52, "listPrice": 45.27, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "VF_FTTH_1000_TVPLUS",
+      "displayName": "Full Fiber 1Gbps Plus με Vodafone TV Plus",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileUnlimited": true
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV Plus",
+        "channels": 35,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": {
+        "router": "Wi-Fi 6",
+        "secureNetFamily": true
+      },
+      "fees": {
+        "activationFee": 5,
+        "activationFeeNote": "Επιδότηση Gigabit Voucher"
+      },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly":  51.30, "listPrice": 45.05, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 56.30, "listPrice": 50.05, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "VF_FTTH_100_TV",
+      "displayName": "Full Fiber 100 με Vodafone TV",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileUnlimited": true
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 25,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": { "router": "Wi-Fi 6" },
+      "fees": { "activationFee": 5, "activationFeeNote": "Επιδότηση Gigabit Voucher" },
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 35.80, "voucherApplied": true },
+        "withoutVodafoneMobileContract": { "monthly": 37.80, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["ADSL"],
+      "planCode": "VF_ADSL_TV",
+      "displayName": "Vodafone 24 με Vodafone TV",
+      "technology": "ADSL",
+      "isStudentOffer": false,
+      "downMbps": 24,
+      "upMbps": 1,
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 25,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 300
+      },
+      "contractMonths": 24,
+      "perks": null,
+      "fees": null,
+      "prices": {
+        "standard": { "monthly": 29.6, "voucherApplied": false }
+      }
+    },
+    {
+      "providerCodes": ["ADSL"],
+      "planCode": "VF_ADSL_TV",
+      "displayName": "Vodafone 24 με Vodafone TV Plus",
+      "technology": "ADSL",
+      "isStudentOffer": false,
+      "downMbps": 24,
+      "upMbps": 1,
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 35,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 300
+      },
+      "contractMonths": 24,
+      "perks": null,
+      "fees": null,
+      "prices": {
+        "standard": { "monthly": 32.9, "voucherApplied": false }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_100"],
+      "planCode": "VF_VDSL_100_TV",
+      "displayName": "Fiber 100 με Vodafone TV",
+      "technology": "VDSL",
+      "downMbps": 100,
+      "upMbps": 10,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 360,
+        "internationalLandlineMinutes": 360,
+        "internationalCountries": 45
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 25,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": { "router": "Wi-Fi 6"  },
+      "fees": null,
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 36.10},
+        "withoutVodafoneMobileContract": { "monthly": 38.10}
+      }
+    },
+    {
+      "providerCodes": ["VDSL_100"],
+      "planCode": "VF_VDSL_100_TVPLUS",
+      "displayName": "Fiber 100 με Vodafone TV Plus",
+      "technology": "VDSL",
+      "downMbps": 100,
+      "upMbps": 10,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 360,
+        "internationalLandlineMinutes": 360,
+        "internationalCountries": 45
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 35,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": { "router": "Wi-Fi 6"  },
+      "fees": null,
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 39.40},
+        "withoutVodafoneMobileContract": { "monthly": 41.40}
+      }
+    },
+    {
+      "providerCodes": ["VDSL_50"],
+      "planCode": "VF_VDSL_50_TV",
+      "displayName": "Vodafone 50 με Vodafone TV",
+      "technology": "VDSL",
+      "downMbps": 50,
+      "upMbps": 5,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 360,
+        "internationalLandlineMinutes": 360,
+        "internationalCountries": 45
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 25,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": { "router": "Wi-Fi 6"},
+      "fees": null,
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 33.10 },
+        "withoutVodafoneMobileContract": { "monthly": 35.10 }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_50"],
+      "planCode": "VF_VDSL_50_TV",
+      "displayName": "Vodafone 50 με Vodafone TV Plus",
+      "technology": "VDSL",
+      "downMbps": 50,
+      "upMbps": 5,
+      "voice": {
+        "landlineUnlimited": true,
+        "mobileMinutes": 360,
+        "internationalLandlineMinutes": 360,
+        "internationalCountries": 45
+      },
+      "tv": {
+        "includesTV": true,
+        "package": "Vodafone TV",
+        "channels": 25,
+        "platforms": ["MAX", "Disney+", "Viaplay"]
+      },
+      "perks": { "router": "Wi-Fi 6"  },
+      "fees": null,
+      "contractMonths": 24,
+      "prices": {
+        "withVodafoneMobileContract": { "monthly": 36.40},
+        "withoutVodafoneMobileContract": { "monthly": 38.40}
+      }
+    }
+  ]
+}

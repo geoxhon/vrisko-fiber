@@ -1,0 +1,224 @@
+{
+  "provider": { "key": "cosmote", "name": "COSMOTE" },
+  "currency": "EUR",
+  "bundleType": "Internet",
+  "plans": [
+    {
+        "providerCodes": ["ADSL"],
+        "planCode": "WHATSUP_DPLAY",
+        "displayName": "WHAT'S UP Student Double Play 24",
+        "technology": "ADSL",
+        "downMbps": 24,
+        "upMbps": 1,
+        "voice": {  },
+        "perks": { "router": "Wi-Fi router" },
+        "contractMonths": 24,
+        "prices": {
+            "standard": { "monthly": 19.90 }
+        },
+        "isStudentOffer": true
+    },
+    {
+      "providerCodes": ["VDSL_50"],
+      "planCode": "WHATSUP_DPLAY_50",
+      "displayName": "WHAT'S UP Student Double Play 50",
+      "technology": "VDSL",
+      "downMbps": 50,
+      "upMbps": 5,
+      "voice": {  },
+      "perks": { "fiberToHome": false, "router": "Wi-Fi router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 23.90 }
+      },
+      "isStudentOffer": true
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "WHATSUP_DPLAY_50",
+      "displayName": "WHAT'S UP Student Double Play 100",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "voice": {  },
+      "perks": { "fiberToHome": false, "router": "Wi-Fi router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 26.90 }
+      },
+      "isStudentOffer": true
+    },
+    {
+        "providerCodes": ["ADSL"],
+        "planCode": "COSMOTE_DPLAY_UNL",
+        "displayName": "Double Play Unlimited",
+        "technology": "ADSL",
+        "downMbps": 24,
+        "upMbps": 1,
+        "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+        "perks": { "router": "Wi-Fi router" },
+        "contractMonths": 24,
+        "prices": {
+            "standard": { "monthly": 27.90 }
+        }
+    },
+    {
+      "providerCodes": ["VDSL_50"],
+      "planCode": "COSMOTE_FTTH_50_ADV_XL",
+      "displayName": "Double Play Advanced XL",
+      "technology": "VDSL",
+      "downMbps": 50,
+      "upMbps": 5,
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 500 },
+      "perks": { "fiberToHome": false, "router": "Wi-Fi router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 28.90 }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_50"],
+      "planCode": "COSMOTE_FTTH_50_ADV_UNL",
+      "displayName": "Double Play Advanced Unlimited",
+      "technology": "VDSL",
+      "downMbps": 50,
+      "upMbps": 5,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "fiberToHome": false, "router": "Wi-Fi router" },
+      "prices": {
+        "standard": { "monthly": 32.90 }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_100"],
+      "planCode": "COSMOTE_VDSL_100_XL",
+      "displayName": "FIBER 100 XL",
+      "technology": "VDSL",
+      "downMbps": 100,
+      "upMbps": 10,
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 500 },
+      "perks": { "fiberToHome": false, "router": "Wi-Fi router" },
+      "prices": {
+        "standard": { "monthly": 33.90 }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_100"],
+      "planCode": "COSMOTE_VDSL_100_UNL",
+      "displayName": "FIBER 100 Unlimited",
+      "technology": "VDSL",
+      "downMbps": 100,
+      "upMbps": 10,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "fiberToHome": false, "router": "Wi-Fi router" },
+      "prices": {
+        "standard": { "monthly": 37.90 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "COSMOTE_FTTH_100_XL",
+      "displayName": "FIBER 100 XL",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 500 },
+      "perks": { "fiberToHome": true, "router": "Wi-Fi router" },
+      "prices": {
+        "standard": { "monthly": 32.29 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "COSMOTE_FTTH_100_UNL",
+      "displayName": "FIBER 100 Unlimited",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "fiberToHome": true, "router": "Wi-Fi router" },
+      "prices": {
+        "standard": { "monthly": 36.10 }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_200"],
+      "planCode": "COSMOTE_VDSL_200_UNL",
+      "displayName": "FIBER 200 Unlimited",
+      "technology": "VDSL",
+      "downMbps": 200,
+      "upMbps": 20,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "fiberToHome": false, "router": "Wi-Fi 6 router (+ mesh extender)" },
+      "prices": {
+        "standard": { "monthly": 45.90 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_200"],
+      "planCode": "COSMOTE_FTTH_200_UNL",
+      "displayName": "FIBER 200 Unlimited",
+      "technology": "FTTH",
+      "downMbps": 200,
+      "upMbps": 20,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "fiberToHome": true, "router": "Wi-Fi 6 router (+ mesh extender)" },
+      "prices": {
+        "standard": { "monthly": 43.72 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "COSMOTE_FTTH_300_UNL",
+      "displayName": "FIBER 300 Unlimited",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      
+      "perks": { "fiberToHome": true, "router": "Wi-Fi router", "tvBonus": "COSMOTE TV Start" },
+      "prices": {
+        "standard": { "monthly": 36.10, "listPrice": 29.85, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "COSMOTE_FTTH_500_UNL",
+      "displayName": "FIBER 500 Unlimited",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "fiberToHome": true, "router": "Wi-Fi router", "tvBonus": "COSMOTE TV Start" },
+      "prices": {
+        "standard": { "monthly": 43.72, "listPrice": 37.47, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "COSMOTE_FTTH_1000_UNL",
+      "displayName": "FIBER 1Gbps Unlimited",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "fiberToHome": true, "router": "Wi-Fi router", "tvBonus": "COSMOTE TV Start" },
+      "prices": {
+        "standard": { "monthly": 51.34, "listPrice": 45.09, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_3000"],
+      "planCode": "COSMOTE_FTTH_3000_UNL",
+      "displayName": "FIBER 3Gbps Unlimited",
+      "technology": "FTTH",
+      "downMbps": 3000,
+      "upMbps": 1500,
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "fiberToHome": true, "router": "Wi-Fi router", "tvBonus": "COSMOTE TV Start" },
+      "prices": {
+        "standard": { "monthly": 70.39, "listPrice": 64.14, "voucherApplied": true }
+      }
+    }
+  ]
+}

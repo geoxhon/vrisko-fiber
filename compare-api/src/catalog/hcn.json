@@ -1,0 +1,119 @@
+{
+  "provider": { "key": "hcn", "name": "HCN" },
+  "currency": "EUR",
+  "bundleType": "Internet",
+  "plans": [
+    {
+      "providerCodes": ["FTTH_50"],
+      "planCode": "HCN_FTTH_50",
+      "displayName": "Fiber 50",
+      "technology": "FTTH",
+      "downMbps": 50,
+      "upMbps": 5,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 50 },
+      "perks": { "router": "Wi-Fi VoIP Router" },
+      "fees": { "activationFee": 55 },
+      "contractMonths": 0,
+      "prices": {
+        "standard": { "monthly": 23.00 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "HCN_FTTH_100",
+      "displayName": "Fiber 100",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 100 },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 0,
+      "fees": { "activationFee": 55 },
+      "prices": {
+        "standard": { "monthly": 27.00 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_200"],
+      "planCode": "HCN_FTTH_200",
+      "displayName": "Fiber 200",
+      "technology": "FTTH",
+      "downMbps": 200,
+      "upMbps": 20,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 100 },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 0,
+      "fees": { "activationFee": 55 },
+      "prices": {
+        "standard": { "monthly": 29.00 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "HCN_FTTH_300",
+      "displayName": "Fiber 300",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 100 },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 0,
+      "fees": { "activationFee": 55 },
+      "prices": {
+        "standard": { "monthly": 31.50, "listPrice": 21.50, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "HCN_FTTH_300",
+      "displayName": "Fiber 300",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 360 },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 0,
+      "fees": { "activationFee": 55 },
+      "prices": {
+        "standard": { "monthly": 31.50, "listPrice": 21.50, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "HCN_FTTH_500",
+      "displayName": "Fiber 500",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 0,
+      "fees": { "activationFee": 55 },
+      "prices": {
+        "standard": { "monthly": 31.00, "listPrice": 21.00, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "HCN_FTTH_1000",
+      "displayName": "Fiber 1000",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "tv": { "includesTV": false },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 0,
+      "fees": { "activationFee": 55 },
+      "prices": {
+        "standard": { "monthly": 40.00, "listPrice": 30.00, "voucherApplied": true }
+      }
+    }
+  ]
+}

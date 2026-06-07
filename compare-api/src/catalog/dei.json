@@ -1,0 +1,52 @@
+{
+  "provider": { "key": "dei", "name": "ΔΕΗ" },
+  "currency": "EUR",
+  "bundleType": "Internet",
+  "plans": [
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "DEI_FTTH_500",
+      "displayName": "Fiber 500",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "tv": { "includesTV": false },
+      "voice": { },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 17.90 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "DEI_FTTH_1000",
+      "displayName": "Fiber 1 Gbps",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "tv": { "includesTV": false },
+      "voice": { },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 19.90 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_3000"],
+      "planCode": "DEI_FTTH_3000",
+      "displayName": "Fiber 2,5 Gbps",
+      "technology": "FTTH",
+      "downMbps": 2500,
+      "upMbps": 1250,
+      "tv": { "includesTV": false },
+      "voice": {  },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 52.90 }
+      }
+    }
+  ]
+}

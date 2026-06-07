@@ -1,0 +1,302 @@
+{
+  "provider": { "key": "nova", "name": "Nova" },
+  "currency": "EUR",
+  "bundleType": "Internet+TV",
+  "plans": [
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "NOVA_3P_FTTH_100_EON_PLUS",
+      "displayName": "Fiber 100 EON+",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": {
+        "includesTV": true,
+        "package": "EON+",
+        "channels": { "total": 109, "hd": 81 },
+        "sports": { "novasports": 14, "cosmoteSport": 11, "cosmoteSport4K": 1, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi VoIP Router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 50.00, "listPrice": 50.00 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "NOVA_3P_FTTH_100_EON",
+      "displayName": "Fiber 100 EON",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": {
+        "includesTV": true,
+        "package": "EON",
+        "channels": { "total": 85, "hd": 58 },
+        "sports": { "novasports": 2, "cosmoteSport": 0, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi VoIP Router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 35.00, "listPrice": 35.00 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_200"],
+      "planCode": "NOVA_3P_FTTH_200_EON_PLUS",
+      "displayName": "Fiber 200 EON+",
+      "technology": "FTTH",
+      "downMbps": 200,
+      "upMbps": 20,
+      "tv": {
+        "includesTV": true,
+        "package": "EON+",
+        "channels": 109,
+        "sports": { "novasports": 14, "cosmoteSport": 11, "cosmoteSport4K": 1, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 52.42, "listPrice": 52.42 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_200"],
+      "planCode": "NOVA_3P_FTTH_200_EON",
+      "displayName": "Fiber 200 EON",
+      "technology": "FTTH",
+      "downMbps": 200,
+      "upMbps": 20,
+      "tv": {
+        "includesTV": true,
+        "package": "EON",
+        "channels": 85,
+        "sports": { "novasports": 2, "cosmoteSport": 0, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 37.42, "listPrice": 37.42 }
+      }
+    },
+    {
+      "providerCodes": ["VDSL_100"],
+      "planCode": "NOVA_3P_VDSL_100_EON_PLUS",
+      "displayName": "Fiber 100 EON+",
+      "technology": "VDSL",
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": {
+        "includesTV": true,
+        "package": "EON+",
+        "channels": { "total": 109, "hd": 81 },
+        "sports": { "novasports": 14, "cosmoteSport": 11, "cosmoteSport4K": 1, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi VoIP Router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 50.00, "listPrice": 50.00 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "NOVA_3P_VDSL_100_EON",
+      "displayName": "Fiber 100 EON",
+      "technology": "VDSL",
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": {
+        "includesTV": true,
+        "package": "EON",
+        "channels": { "total": 85, "hd": 58 },
+        "sports": { "novasports": 2, "cosmoteSport": 0, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi VoIP Router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 35.00, "listPrice": 35.00 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "NOVA_3P_FTTH_300_EON_PLUS",
+      "displayName": "Fiber 300 EON+",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "tv": {
+        "includesTV": true,
+        "package": "EON+",
+        "channels": 109,
+        "sports": { "novasports": 14, "cosmoteSport": 11, "cosmoteSport4K": 1, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 56.56, "listPrice": 48.22, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "NOVA_3P_FTTH_300_EON",
+      "displayName": "Fiber 300 EON",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "tv": {
+        "includesTV": true,
+        "package": "EON",
+        "channels": 85,
+        "sports": { "novasports": 2, "cosmoteSport": 0, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 41.56, "listPrice": 33.22, "voucherApplied": true }
+      }
+    },
+    
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "NOVA_3P_FTTH_500_EON_PLUS",
+      "displayName": "Fiber 500 EON+",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "tv": {
+        "includesTV": true,
+        "package": "EON+",
+        "channels": 109,
+        "sports": { "novasports": 14, "cosmoteSport": 11, "cosmoteSport4K": 1, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 61.31, "listPrice": 52.97, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "NOVA_3P_FTTH_500_EON",
+      "displayName": "Fiber 500 EON",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "tv": {
+        "includesTV": true,
+        "package": "EON",
+        "channels": 85,
+        "sports": { "novasports": 2, "cosmoteSport": 0, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 46.31, "listPrice": 37.97, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "NOVA_3P_FTTH_1000_EON_PLUS",
+      "displayName": "Fiber 1Giga EON+",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "tv": {
+        "includesTV": true,
+        "package": "EON+",
+        "channels": 109,
+        "sports": { "novasports": 14, "cosmoteSport": 11, "cosmoteSport4K": 1, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 66.09, "listPrice": 57.75, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "NOVA_3P_FTTH_1000_EON",
+      "displayName": "Fiber 1Giga EON",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "tv": {
+        "includesTV": true,
+        "package": "EON",
+        "channels": 85,
+        "sports": { "novasports": 2, "cosmoteSport": 0, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 51.09, "listPrice": 42.75, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_3000"],
+      "planCode": "NOVA_3P_FTTH_3000_EON_PLUS",
+      "displayName": "Fiber 3Giga EON+",
+      "technology": "FTTH",
+      "downMbps": 3000,
+      "upMbps": 1500,
+      "tv": {
+        "includesTV": true,
+        "package": "EON+",
+        "channels": 109,
+        "sports": { "novasports": 14, "cosmoteSport": 11, "cosmoteSport4K": 1, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 83.34, "listPrice": 75.00, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_3000"],
+      "planCode": "NOVA_3P_FTTH_3000_EON",
+      "displayName": "Fiber 3Giga EON",
+      "technology": "FTTH",
+      "downMbps": 3000,
+      "upMbps": 1500,
+      "tv": {
+        "includesTV": true,
+        "package": "EON",
+        "channels": 85,
+        "sports": { "novasports": 2, "cosmoteSport": 0, "novacinema": 4, "kids": 8 },
+        "onDemandApprox": 6000
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Wi-Fi 6 router" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 68.34, "listPrice": 60.00, "voucherApplied": true }
+      }
+    }
+  ]
+}

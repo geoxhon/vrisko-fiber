@@ -1,0 +1,97 @@
+{
+  "provider": { "key": "cosmote", "name": "COSMOTE" },
+  "currency": "EUR",
+  "bundleType": "Internet+TV",
+  "plans": [
+    {
+      "providerCodes": ["VDSL_50"],
+      "planCode": "COSMOTE_DOUBLE_PLAY_50_CINEMA_NETFLIX",
+      "displayName": "Double Play Advanced XL με TV Cinema & Netflix",
+      "technology": "VDSL",
+      "downMbps": 50,
+      "upMbps": 5,
+      "tv": {
+        "includesTV": true,
+        "package": "COSMOTE TV Cinema & Netflix"
+      },
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 500 },
+      "perks": { "router": "Δωρεάν Εξοπλισμός", "tvBonus": "Netflix" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 45.29 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_100"],
+      "planCode": "COSMOTE_FIBER_100_TV_FULL",
+      "displayName": "Fiber 100 XL με TV Full",
+      "technology": "FTTH",
+      "downMbps": 100,
+      "upMbps": 10,
+      "tv": {
+        "includesTV": true,
+        "package": "COSMOTE TV Full"
+      },
+      "voice": { "landlineUnlimited": true, "mobileMinutes": 500 },
+      "perks": { "router": "Δωρεάν Εξοπλισμός" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 55.90 }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_300"],
+      "planCode": "COSMOTE_FIBER_300_TV_FULL",
+      "displayName": "Fiber 300 Unlimited με TV Full",
+      "technology": "FTTH",
+      "downMbps": 300,
+      "upMbps": 150,
+      "tv": {
+        "includesTV": true,
+        "package": "COSMOTE TV Full"
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Δωρεάν Εξοπλισμός" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 56.48, "listPrice": 50.23, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_500"],
+      "planCode": "COSMOTE_FIBER_500_TV_FULL_NETFLIX",
+      "displayName": "Fiber 500 Unlimited με TV Full & Netflix",
+      "technology": "FTTH",
+      "downMbps": 500,
+      "upMbps": 250,
+      "tv": {
+        "includesTV": true,
+        "package": "COSMOTE TV Full & Netflix"
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Δωρεάν Εξοπλισμός", "tvBonus": "Netflix" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly":  72.00, "listPrice": 65.75, "voucherApplied": true }
+      }
+    },
+    {
+      "providerCodes": ["FTTH_1000"],
+      "planCode": "COSMOTE_FIBER_1G_TV_FULL_NETFLIX",
+      "displayName": "Fiber 1Gbps Unlimited με TV Full & Netflix",
+      "technology": "FTTH",
+      "downMbps": 1000,
+      "upMbps": 500,
+      "tv": {
+        "includesTV": true,
+        "package": "COSMOTE TV Full & Netflix"
+      },
+      "voice": { "landlineUnlimited": true, "mobileUnlimited": true },
+      "perks": { "router": "Δωρεάν Εξοπλισμός", "tvBonus": "Netflix" },
+      "contractMonths": 24,
+      "prices": {
+        "standard": { "monthly": 74.85, "listPrice": 68.60, "voucherApplied": true }
+      }
+    }
+  ]
+}
